@@ -56,6 +56,7 @@ dpf_add_plugin(${PROJECT_NAME}
         src/UI.cpp
         src/UISubroutines.cpp
         src/PresetManager.cpp
+        src/FactoryPresets.cpp
         src/subwindows/PresetManagerWindow.cpp
         src/subwindows/FileBrowserStuff.cpp
         src/subwindows/MessageBoxStuff.cpp
